@@ -1,0 +1,12 @@
+<igx-grid #grid1 [data]="data" [autoGenerate]="false" 
+height="850px" width="100%" [allowFiltering]="true"
+  [filterMode]="'excelStyleFilter'" [resourceStrings]="gridStrings" >
+  <igx-column field="Discontinued" [dataType]="'boolean'">
+  </igx-column>
+  <igx-column field="ProductName">
+  </igx-column>
+  <igx-column field="UnitPrice">
+  </igx-column>
+  <igx-column field="OrderDate" [dataType]="'date'">
+  </igx-column>
+</igx-grid>
